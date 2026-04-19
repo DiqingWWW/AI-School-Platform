@@ -1,0 +1,13 @@
+{
+  "name": "AI教育平台 - 生涯规划",
+  "description": "面向高校的AI驱动生涯规划及教育SaaS平台，包含多级权限管理、RIASEC测评、AI面试模拟及智能生涯咨询。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI面试",
+    "生涯测评",
+    "租户管理"
+  ]
+}
